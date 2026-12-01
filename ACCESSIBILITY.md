@@ -17,15 +17,15 @@ protokolů. Přesná skóre ani výsledky před opravami proto nelze zpětně ov
 
 ## Nalezené problémy a jejich opravy
 
-Níže jsou zapsané čtyři skutečné nálezy. Poslední dvě opravy jsou v pracovním
-stromu; jejich commit hash se doplní po vytvoření commitu.
+Níže jsou zapsané čtyři skutečné nálezy. Poslední dvě opravy byly zahrnuty do
+commitu `acf5b29`.
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
 | Odkazy ve `forced-colors` neměly explicitní systémový obrys `Highlight` kvůli specificitě selektoru | Kontrola kaskády CSS | `4bddb79` | 2.4.7 |
 | Karty v `prefers-contrast: more` zachovávaly průhledné pozadí a rozostření | Kontrola pravidla vyššího kontrastu v CSS | `4bddb79` | 1.4.3 (související opatření; selhání kontrastu nebylo naměřeno) |
-| Ohraničení tabulky mělo v běžném světlém režimu kontrast jen 1,29:1 vůči záhlaví tabulky | Výpočet kontrastu barev v CSS | Opraveno změnou `--line` na `#817c72`; hash doplní autor po commitu | 1.4.11 |
-| Alternativní text obrázku mapy projektu neodpovídal jeho obsahu | Vizuální kontrola obrázku a porovnání s atributem `alt` | Opraveno přesnějším popisem; hash doplní autor po commitu | 1.1.1 |
+| Ohraničení tabulky mělo v běžném světlém režimu kontrast jen 1,29:1 vůči záhlaví tabulky | Výpočet kontrastu barev v CSS | Opraveno změnou `--line` na `#817c72`; `acf5b29` | 1.4.11 |
+| Alternativní text obrázku mapy projektu neodpovídal jeho obsahu | Vizuální kontrola obrázku a porovnání s atributem `alt` | Opraveno přesnějším popisem; `acf5b29` | 1.1.1 |
 
 U druhého bodu šlo o úpravu chování v režimu vyššího kontrastu, nikoli o
 naměřené porušení minimálního poměru kontrastu.
