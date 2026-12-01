@@ -266,6 +266,11 @@ footer {
     --line: #000000;
   }
 
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
+
   * {
     background-image: none !important;
   }
@@ -406,7 +411,8 @@ footer {
     border: 2px solid ButtonText;
   }
 
-  :focus-visible {
+  :focus-visible,
+  a:focus-visible {
     outline: .2rem solid Highlight;
     outline-offset: .2rem;
   }
