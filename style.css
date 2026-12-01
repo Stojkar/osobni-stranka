@@ -5,7 +5,7 @@
   --ink: #192923;
   --muted: #46564f;
   --accent: #963b20;
-  --line: #d7d1c6;
+  --line: #817c72;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   line-height: 1.6;
 }
@@ -266,6 +266,11 @@ footer {
     --line: #000000;
   }
 
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
+
   * {
     background-image: none !important;
   }
@@ -406,7 +411,8 @@ footer {
     border: 2px solid ButtonText;
   }
 
-  :focus-visible {
+  :focus-visible,
+  a:focus-visible {
     outline: .2rem solid Highlight;
     outline-offset: .2rem;
   }
