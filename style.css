@@ -51,7 +51,10 @@ footer { padding: 1.5rem 1rem; background: #123b36; color: #fff; text-align: cen
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  #projekty {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
