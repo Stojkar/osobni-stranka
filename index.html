@@ -5,15 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Marek Šmíd – osobní stránka</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
-    <p>TODO: jedna věta o vás.</p>
+    <h1>Marek Šmíd</h1>
+    <p>Student informačních technologií, kterého baví programování a tvorba her.</p>
+    <img class="profile-photo" src="img/moje-fotka.png" alt="Portrét Marka Šmída">
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,35 +29,57 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>TODO: pár vět o vás.</p>
+      <p>Jsem kreativní student a programování beru jako způsob, jak oživovat vlastní nápady. Baví mě hlavně vývoj her, hledání logických řešení a učení se novým technologiím.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
       <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
+        <h3>Recept na svobodu</h3>
+        <img src="img/recept-na-svobodu.png" alt="Ilustrace otevřené knihy a herních předmětů symbolizujících textovou adventuru">
+        <p>Textová adventura v Javě, ve které hráč kombinuje předměty a strategicky se rozhoduje. Různé volby mění průběh příběhu a vedou ke čtyřem možným koncům.</p>
+        <p><small>Java a JSON · 2025–2026</small></p>
+      </article>
+      <article class="card">
+        <h3>Whugo</h3>
+        <img src="img/whugo.png" alt="Lesní prostředí hry Whugo s rybníkem a cestou mezi stromy">
+        <p>2D point-and-click adventura v Javě a JavaFX. Hráč prozkoumává propojené lokace, sbírá a používá předměty a řeší hádanky. Hra obsahuje také volitelný chat s postavou Hugem, který využívá lokální jazykový model přes Ollamu.</p>
+        <p><small>Java 21, JavaFX a Ollama · <a href="https://github.com/Stojkar/Whugo">Zdrojový kód projektu Whugo na GitHubu</a></small></p>
+      </article>
+      <article class="card">
+        <h3>Broučí dobrodružství</h3>
+        <img src="img/brouci-dobrodruzstvi.png" alt="Ilustrace brouka v tajemném lese s kapradinami a houbami">
+        <p>Atmosférické RPG v Unity zasazené do magického lesa zasaženého parazitickou infekcí. Pracuji na pohybu postavy a návrhu soubojového systému; hra je ve fázi prototypování.</p>
+        <p><small>Unity · 2025–současnost</small></p>
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Přehled dovedností a oblastí, kterým se věnuji</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
-            <th scope="col">Úroveň</th>
+            <th scope="col">Zkušenosti</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
+            <th scope="row">Java</th>
+            <td>Vývoj textových her a práce s JSON</td>
+          </tr>
+          <tr>
+            <th scope="row">Unity</th>
+            <td>Vývoj a prototypování her</td>
+          </tr>
+          <tr>
+            <th scope="row">Blender</th>
+            <td>3D modelování</td>
+          </tr>
+          <tr>
+            <th scope="row">Tvorba médií</th>
+            <td>Videa a animace</td>
           </tr>
         </tbody>
       </table>
@@ -65,15 +88,16 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>E-mail: <a href="mailto:marekksmid@gmail.com">marekksmid@gmail.com</a></p>
+        <p>Telefon: <a href="tel:+420777097059">+420 777 097 059</a></p>
+        <p>GitHub: <a href="https://github.com/Stojkar">Stojkar – GitHub profil</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>© 2026 Marek Šmíd</p>
   </footer>
 </body>
 </html>
