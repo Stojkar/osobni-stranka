@@ -7,9 +7,12 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
-| Test klávesnicí | TODO | TODO |
+| Lighthouse (Accessibility) | Údaj se nedochoval | Podle sdělení autora dopadl test velmi dobře; přesné skóre se nedochovalo |
+| WAVE (Errors a Contrast Errors) | Údaj se nedochoval | Podle sdělení autora bez chyb; výstup ani přesné počty se nedochovaly |
+| Test klávesnicí | Údaj se nedochoval | Podle sdělení autora proběhl bez chyb; podrobný záznam se nedochoval |
+
+Výsledky po opravách jsou uvedeny podle vzpomínky autora, nikoli podle uložených
+protokolů. Přesná skóre ani výsledky před opravami proto nelze zpětně ověřit.
 
 ## Nalezené problémy a jejich opravy
 
