@@ -135,5 +135,18 @@ footer { padding: 1.5rem 1rem; background: #123b36; color: #fff; text-align: cen
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  :root {
+    --page: Canvas;
+    --surface: Canvas;
+    --ink: CanvasText;
+    --muted: CanvasText;
+    --accent: LinkText;
+    --line: ButtonBorder;
+  }
+  .site-header { border-bottom: 1px solid ButtonBorder; }
+  footer { border-top: 1px solid ButtonBorder; }
+  .card, th, td { border: 1px solid ButtonBorder; }
+  .site-header nav a { border: 1px solid ButtonBorder; color: LinkText; }
+  .skip-link { background: Canvas; color: CanvasText; border: 2px solid ButtonText; }
+  :focus-visible { outline: .2rem solid Highlight; outline-offset: .2rem; }
 }
