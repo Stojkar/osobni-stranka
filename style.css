@@ -28,7 +28,7 @@ a { color: var(--accent); transition: color .2s ease; }
 main { max-width: 72rem; margin: 0 auto; padding: 2rem 1rem; }
 section { margin-block-end: 2rem; }
 h2 { margin: 0 0 1rem; color: #123b36; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; }
-.card { padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 1rem; animation: karta-vstup .4s ease both; transition: transform .2s ease; }
+.card { padding: 1.25rem; background-color: var(--surface); background-color: color-mix(in srgb, var(--surface) 85%, transparent); backdrop-filter: blur(6px); border: 1px solid var(--line); border-radius: 1rem; animation: karta-vstup .4s ease both; transition: transform .2s ease; }
 .card:hover { transform: translateY(-2px); }
 @keyframes karta-vstup {
   from { opacity: 0; transform: translateY(.5rem); }
@@ -128,7 +128,10 @@ footer { padding: 1.5rem 1rem; background: #123b36; color: #fff; text-align: cen
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
